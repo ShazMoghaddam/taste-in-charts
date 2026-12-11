@@ -1,0 +1,21 @@
+# Hand decisions about Wikidata IDs. These always win over the automatic match.
+#
+#   Title: Q123     use this Wikidata item
+#   Title: null     not on Wikidata; the facts come from data/overrides.yaml
+#
+# Songs are named "Title | first artist", as one title can have several songs.
+
+films:
+  # Abad va Yek Rooz (Saeed Roustayi). The search picks a Finnish 2016 film instead.
+  Life and a Day: Q22665867
+
+books:
+  # The search finds a 2023 German novel called Mindset; Dweck's book has its full title.
+  Mindset: Q118903178
+
+music:
+  # The list title is longer than the Wikidata name, so the automatic match skips these.
+  Another Brick in the Wall, Pt. 2 | Pink Floyd: Q111831632
+  Caribbean Queen (No More Love On The Run) | Billy Ocean: Q977668
+  # Zedbazi's song is on Wikidata, but with no performer recorded.
+  Tabestoon Kootahe | Zedbazi: Q25426310
