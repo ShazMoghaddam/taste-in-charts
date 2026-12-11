@@ -123,8 +123,47 @@ def songs(f: Fetcher, mbf: Fetcher) -> tuple[pd.DataFrame, pd.DataFrame]:
     table["genre_family"] = [
         genre_family(g, lang) for g, lang in zip(table["genres"], table["language"], strict=True)
     ]
-    table = apply(table, "music", [list_key("music", r) for _, r in items.iterrows()])
+    keys = [list_key("music", r) for _, r in items.iterrows()]
+    table = apply(table, "music", keys)
+    table = shaz_knowledge(table, keys)
     return table, artists
+
+
+def shaz_knowledge(table: pd.DataFrame, keys: list[str]) -> pd.DataFrame:
+    """Fill what no source has from Shaz's own knowledge, marked as such.
+
+    - artist_genres: the genre family of artists neither source covers.
+    - decade_estimates: a rough release decade for undated songs. Only the
+      decade is filled; the exact year stays unknown. Where a MusicBrainz year
+      falls in a different decade, it's a later reissue (streaming uploads of
+      older Persian songs are common), so that year is dropped.
+    """
+    data = yaml.safe_load((DATA / "overrides.yaml").read_text(encoding="utf-8")) or {}
+    table = table.copy()
+    for artist, family in (data.get("artist_genres") or {}).items():
+        table.loc[table["artist"] == artist, "genre_family"] = family
+    # A song with no genre takes its artist's usual family from their other
+    # songs on the list (Ebi's Derakht from his other Persian pop songs).
+    known = table[table["genre_family"].ne("")].groupby("artist")["genre_family"]
+    usual = known.agg(lambda g: g.value_counts().index[0])
+    missing = table["genre_family"].eq("") & table["artist"].isin(usual.index)
+    table.loc[missing, "genre_family"] = table.loc[missing, "artist"].map(usual)
+
+    year = pd.to_numeric(table["year"], errors="coerce")
+    table["decade"] = [f"{int(y) // 10 * 10}s" if pd.notna(y) else "" for y in year]
+    table["decade_source"] = ["year" if pd.notna(y) else "" for y in year]
+    rows = {k: i for i, k in enumerate(keys)}
+    for key, decade in (data.get("decade_estimates") or {}).items():
+        if key not in rows:
+            raise ValueError(f"decade_estimates names a song that isn't on the list: {key}")
+        i = table.index[rows[key]]
+        if table.at[i, "decade"] and table.at[i, "decade"] != decade:
+            if table.at[i, "year_source"] != "musicbrainz":
+                raise ValueError(f"{key}: estimate {decade} disagrees with {table.at[i, 'year']}")
+            table.at[i, "year"], table.at[i, "year_source"] = "", ""
+        if table.at[i, "decade_source"] != "year" or not table.at[i, "year"]:
+            table.at[i, "decade"], table.at[i, "decade_source"] = decade, "estimate"
+    return table
 
 
 LANGUAGE_NAMES = {"African-American English": "English"}

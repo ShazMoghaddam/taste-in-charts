@@ -46,6 +46,14 @@ def test_collaborations_match_featured_artists():
 
 def test_every_override_has_a_source():
     overrides = yaml.safe_load((DATA / "overrides.yaml").read_text(encoding="utf-8"))
-    for entries in overrides.values():
-        for key, fields in (entries or {}).items():
+    for kind in ("films", "books", "music"):
+        for key, fields in (overrides.get(kind) or {}).items():
             assert str(fields.get("source", "")).startswith("https://"), key
+
+
+def test_decades_follow_the_year_or_are_marked_as_estimates():
+    music = load("music")
+    dated = music["year"] != ""
+    expected = music.loc[dated, "year"].str[:3] + "0s"
+    assert music.loc[dated, "decade"].eq(expected).all()
+    assert music.loc[~dated & music["decade"].ne(""), "decade_source"].eq("estimate").all()

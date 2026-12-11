@@ -41,6 +41,7 @@ music:
     original_year: 2017
     original_wikidata: Q28572509
     language: Spanish
+    genre_family: Latin and world
     source: https://www.wikidata.org/wiki/Q28572509
   Losing My Religion | Oscar and the Wolf:
     cover_of: R.E.M.
@@ -66,15 +67,23 @@ music:
   Fumemos un Cigarrillo | Piero:
     language: Spanish
     source: https://musicbrainz.org/search?query=Fumemos+un+Cigarrillo&type=recording
+  # A dembow track that went viral on TikTok; released 7 October 2026.
   Dame Hombro | Bulin 47:
     language: Spanish
-    source: https://musicbrainz.org/search?query=Dame+Hombro&type=recording
+    year: 2026
+    year_source: override
+    genre_family: Latin and world
+    source: https://lyricsraag.com/?p=345957
   Quedate Luna | Devendra Banhart:
     language: Spanish
     source: https://musicbrainz.org/search?query=Quedate+Luna&type=recording
+  # A flamenco song, released 27 August 2026.
   comare | Yerai Cortés:
     language: Spanish
-    source: https://musicbrainz.org/search?query=comare+Yerai&type=recording
+    year: 2026
+    year_source: override
+    genre_family: Latin and world
+    source: https://lyricsraag.com/?p=321612
   Tenha Fé, Pois Amanhã um Lindo Dia Vai Nascer | Os Originais Do Samba:
     language: Portuguese
     source: https://musicbrainz.org/search?query=Tenha+F%C3%A9&type=recording
@@ -91,3 +100,31 @@ music:
     year: 1979
     year_source: override
     source: https://www.wikidata.org/wiki/Q567940
+
+# Genre family by main artist, for artists neither source gives a genre for.
+# Source: Shaz, who knows these artists; checked against their music.
+artist_genres:
+  Erfan: Persian hip-hop
+  Mehrad Hidden: Persian hip-hop
+  Sohrab Mj: Persian hip-hop
+  Behzad Leito: Persian hip-hop
+  Sijal: Persian hip-hop
+  Dorcci: Persian hip-hop
+  Shahin Najafi: Persian hip-hop
+  poobon: Persian hip-hop and R&B
+
+# Rough release dates from Shaz, for songs no source dates. These only set the
+# decade (for the by-decade charts); the exact year stays unknown.
+decade_estimates:
+  Tabestoon Kootahe | Zedbazi: 2000s       # about 22 years old
+  Hadaf Had Nadare | Erfan: 2000s          # about 20 years old
+  Golkhooneh | Sina Hejazi: 2010s          # about 12 to 13 years old
+  Nakhastam | Erfan: 2010s                 # about 10 to 12 years old
+  Az Tehran Motenaferan | Sohrab Mj: 2020s # within the last five years
+  Akharin Mashough | poobon: 2020s         # about 5 to 6 years old
+  D3L - Remix | poobon: 2020s              # about 5 to 6 years old
+  Damn Things | Dorcci: 2020s              # last two or three years
+  Mano Bespar | Mehrad Hidden: 2020s       # last two or three years
+  Oomadam Too Shahr | Sijal: 2020s         # last two or three years
+  Oof | Mehrad Hidden: 2020s               # last two or three years (less sure)
+  Dashi | Shahin Najafi: 2020s             # a few months old (2026)
