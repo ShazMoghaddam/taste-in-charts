@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import time
 from pathlib import Path
 
@@ -80,8 +81,12 @@ class Fetcher:
 
 
 def cache_key(url: str, params: dict) -> str:
-    """A readable folder per endpoint, and a short hash of the exact request."""
-    endpoint = url.split("//", 1)[-1].replace("/", "_")
+    """A readable folder per endpoint, and a short hash of the exact request.
+
+    The folder name keeps only letters, digits, dots, dashes and underscores, so
+    it's a safe file name on every system (no colons from 'Special:EntityData').
+    """
+    endpoint = re.sub(r"[^A-Za-z0-9._-]+", "_", url.split("//", 1)[-1])
     body = json.dumps(params, sort_keys=True, ensure_ascii=False)
     digest = hashlib.sha256(body.encode()).hexdigest()[:16]
     return f"{endpoint}/{digest}.json"

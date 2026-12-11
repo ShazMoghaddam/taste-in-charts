@@ -12,6 +12,16 @@ films:
 books:
   # The search finds a 2023 German novel called Mindset; Dweck's book has its full title.
   Mindset: Q118903178
+  # Suzanne O'Sullivan's 2015 book (confirmed).
+  It's All in Your Head: Q28451342
+  # The School of Life books aren't on Wikidata. The search finds other books
+  # with the same names (a Clare Chambers novel, a Catalan book).
+  Small Pleasures: null
+  Calm: null
+  # Daniel H. Pink's When isn't on Wikidata; the search finds a novel by Victoria Laurie.
+  When: null
+  # No author recorded, so there's nothing to match on.
+  Stoicism: null
 
 music:
   # The list title is longer than the Wikidata name, so the automatic match skips these.

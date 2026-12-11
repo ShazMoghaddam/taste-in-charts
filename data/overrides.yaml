@@ -1,0 +1,93 @@
+# Hand-checked facts that replace or fill in what the sources give.
+#
+# Every entry names the field it changes and a source anyone can check. Use it
+# when Wikidata or MusicBrainz is wrong, or has nothing for a title. Keys are the
+# same as in data/pins.yaml: the title for films and books, "Title | first
+# artist" for songs.
+
+films:
+  # Wikidata's cast list is in the order editors entered it, which is nearly
+  # always billing order. These are the films where it isn't.
+  American History X:
+    lead_actors: Edward Norton; Edward Furlong; Beverly D'Angelo
+    source: https://en.wikipedia.org/wiki/American_History_X
+  Scarface:
+    lead_actors: Al Pacino; Steven Bauer; Michelle Pfeiffer
+    source: https://en.wikipedia.org/wiki/Scarface_(1983_film)
+  The Imitation Game:
+    lead_actors: Benedict Cumberbatch; Keira Knightley; Matthew Goode
+    source: https://en.wikipedia.org/wiki/The_Imitation_Game
+  Far from the Madding Crowd:
+    lead_actors: Carey Mulligan; Matthias Schoenaerts; Michael Sheen
+    source: https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd_(2015_film)
+  # Wikidata gives 2014 (its production year); it premiered at the Fajr Film
+  # Festival in 2016.
+  Life and a Day:
+    year: 2016
+    lead_actors: Payman Maadi; Navid Mohammadzadeh; Parinaz Izadyar
+    source: https://en.wikipedia.org/wiki/Life_and_a_Day
+
+books:
+  # Wikidata lists French (it has a French edition's language on the work).
+  The Boy in the Striped Pyjamas:
+    language: English
+    source: https://en.wikipedia.org/wiki/The_Boy_in_the_Striped_Pyjamas
+
+music:
+  # Covers: the playlist has a later version. The year shown is the version's;
+  # the original is credited alongside.
+  Despacito | The Mariachis:
+    cover_of: Luis Fonsi; Daddy Yankee
+    original_year: 2017
+    original_wikidata: Q28572509
+    language: Spanish
+    source: https://www.wikidata.org/wiki/Q28572509
+  Losing My Religion | Oscar and the Wolf:
+    cover_of: R.E.M.
+    original_year: 1991
+    original_wikidata: Q901333
+    source: https://www.wikidata.org/wiki/Q901333
+  Bang Bang (My Baby Shot Me Down) | Nancy Sinatra:
+    cover_of: Cher
+    original_year: 1966
+    original_wikidata: Q523052
+    source: https://www.wikidata.org/wiki/Q523052
+  All I Do is Win | Hustling Beatz:
+    cover_of: DJ Khaled
+    original_year: 2010
+    original_wikidata: Q1710029
+    source: https://www.wikidata.org/wiki/Q1710029
+
+  # Songs not in English. Wikidata gives a song's language for some songs; for
+  # the rest the default is English on "Play list" and Persian on "Irani".
+  Aïcha | Khaled:
+    language: French
+    source: https://www.wikidata.org/wiki/Q794635
+  Fumemos un Cigarrillo | Piero:
+    language: Spanish
+    source: https://musicbrainz.org/search?query=Fumemos+un+Cigarrillo&type=recording
+  Dame Hombro | Bulin 47:
+    language: Spanish
+    source: https://musicbrainz.org/search?query=Dame+Hombro&type=recording
+  Quedate Luna | Devendra Banhart:
+    language: Spanish
+    source: https://musicbrainz.org/search?query=Quedate+Luna&type=recording
+  comare | Yerai Cortés:
+    language: Spanish
+    source: https://musicbrainz.org/search?query=comare+Yerai&type=recording
+  Tenha Fé, Pois Amanhã um Lindo Dia Vai Nascer | Os Originais Do Samba:
+    language: Portuguese
+    source: https://musicbrainz.org/search?query=Tenha+F%C3%A9&type=recording
+  Mavişim | İbrahim Tatlıses:
+    language: Turkish
+    source: https://musicbrainz.org/search?query=Mavi%C5%9Fim&type=recording
+  مبسوطة | Simone:
+    language: Arabic
+    source: https://musicbrainz.org/search?query=%D9%85%D8%A8%D8%B3%D9%88%D8%B7%D8%A9&type=recording
+
+  # Wikidata's item for Part 2 has no date, and MusicBrainz's earliest match is
+  # a 1999 reissue. The single came out in November 1979.
+  Another Brick in the Wall, Pt. 2 | Pink Floyd:
+    year: 1979
+    year_source: override
+    source: https://www.wikidata.org/wiki/Q567940

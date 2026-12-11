@@ -71,15 +71,10 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | Mum's Guest | 2004 | Mum's Guest | 2004 | Dariush Mehrjui | [Q3029995](https://www.wikidata.org/wiki/Q3029995) |
 | sure | Leila's Brothers | 2022 | Leila's Brothers | 2022 | Saeed Roustayi | [Q108901009](https://www.wikidata.org/wiki/Q108901009) |
 
-## Books (33: 15 sure, 1 pinned, 5 check, 12 none)
+## Books (33: 15 sure, 2 pinned, 0 check, 16 none)
 
 |  | title | author | wikidata_label | wikidata_year | wikidata_people | Wikidata |
 |---|---|---|---|---|---|---|
-| check | Calm | Michael Acton Smith | Calm at Sunset, Calm at Dawn | 1989 | Paul Watkins | [Q5023033](https://www.wikidata.org/wiki/Q5023033) |
-| check | It's All in Your Head |  | It's All in Your Head | 2015 | Suzanne O'Sullivan | [Q28451342](https://www.wikidata.org/wiki/Q28451342) |
-| check | When | Daniel H. Pink | When |  | Victoria Laurie | [Q138569790](https://www.wikidata.org/wiki/Q138569790) |
-| check | Small Pleasures | The School of Life | Small Pleasures |  | Clare Chambers | [Q107481776](https://www.wikidata.org/wiki/Q107481776) |
-| check | Stoicism |  | Stoicism: A Very Short Introduction | 2018 | Brad Inwood | [Q114004665](https://www.wikidata.org/wiki/Q114004665) |
 | none | The School of Life: An Emotional Education | Alain de Botton |  |  |  |  |
 | none | Feel the Fear and Do It Anyway | Susan Jeffers |  |  |  |  |
 | none | Man's Search for Himself | Rollo May |  |  |  |  |
@@ -87,12 +82,17 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | none | The Book You Wish Your Parents Had Read | Philippa Perry |  |  |  |  |
 | none | Hard and Easy |  |  |  |  |  |
 | none | The French Art of Not Trying Too Hard | Ollivier Pourriol |  |  |  |  |
+| none | Calm | The School of Life |  |  |  |  |
+| none | When | Daniel H. Pink |  |  |  |  |
+| none | Small Pleasures | The School of Life |  |  |  |  |
 | none | A Simpler Life | The School of Life |  |  |  |  |
 | none | The Practice of Not Thinking | Ryunosuke Koike |  |  |  |  |
 | none | Calm (Copenhagen) |  |  |  |  |  |
 | none | Philosophy of the Home | Emanuele Coccia |  |  |  |  |
+| none | Stoicism |  |  |  |  |  |
 | none | The Concise Laws of Human Nature | Robert Greene |  |  |  |  |
 | pinned | Mindset | Carol Dweck | Mindset: The New Psychology of Success | 2007 | Carol S. Dweck | [Q118903178](https://www.wikidata.org/wiki/Q118903178) |
+| pinned | It's All in Your Head | Suzanne O'Sullivan | It's All in Your Head | 2015 | Suzanne O'Sullivan | [Q28451342](https://www.wikidata.org/wiki/Q28451342) |
 | sure | Ikigai | Héctor García; Francesc Miralles | Ikigai: The Japanese secret to a long and happy life | 2016 | Francesc Miralles | [Q131359765](https://www.wikidata.org/wiki/Q131359765) |
 | sure | Less Is More | Jason Hickel | Less is more | 2020 | Jason Hickel | [Q113009562](https://www.wikidata.org/wiki/Q113009562) |
 | sure | Atomic Habits | James Clear | Atomic Habits | 2025 | James Clear | [Q98178602](https://www.wikidata.org/wiki/Q98178602) |

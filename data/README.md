@@ -8,7 +8,10 @@ Everything here starts from three hand-picked lists and is built by scripts from
 | `pins.yaml` | Hand decisions about Wikidata IDs. These always win over the automatic match |
 | `ids/` | The Wikidata ID matched to each title, with a confidence |
 | `review/matches.md` | The matches as a table to check by eye, with links to Wikidata |
-| `cache/` | Saved Wikidata answers (git-ignored). Delete it, or pass `--refresh`, to ask again |
+| `overrides.yaml` | Hand-checked facts that fix or fill in the sources, each with a source link |
+| `processed/` | The clean tables the report reads: `films.csv`, `books.csv`, `music.csv`, `artists.csv` |
+| `review/films.md` | Each film's director and lead actors, to check by eye |
+| `cache/` | Saved Wikidata and MusicBrainz answers (git-ignored). Delete it, or pass `--refresh`, to ask again |
 
 ## Matching titles to Wikidata
 
@@ -33,3 +36,25 @@ Each match gets a confidence:
 | `none` | Not on Wikidata. The facts come from hand-checked overrides instead |
 
 Once a match is confirmed, pin it if it isn't `sure`, so later runs can never drift to a different film or song with the same name.
+
+## Building the clean tables
+
+```bash
+python data/build.py    # about ten minutes the first time, seconds once cached
+```
+
+| Source | What it gives |
+| --- | --- |
+| [Wikidata](https://www.wikidata.org/) | Films: year, director, cast, countries, language, genres, runtime, Oscars. Books: author, author's country, year, genres, language. Songs: release date, genres, language, awards. Artists: country |
+| [MusicBrainz](https://musicbrainz.org/) | Songs: first release date (where Wikidata has none), credited artists ("feat."), artist genres |
+| `overrides.yaml` | Fixes where a source is wrong, and facts for titles neither source has |
+
+Which source wins, highest first: `overrides.yaml`, then Wikidata, then MusicBrainz. Every song row records where its year came from (`year_source`).
+
+A few rules worth knowing:
+
+- **Lead actors** are the first three in Wikidata's cast list, which is nearly always billing order. Films where it isn't are fixed in `overrides.yaml`.
+- **Song years** come from Wikidata when it has the song, because MusicBrainz's earliest release can be a demo or a mislabelled bootleg. MusicBrainz fills the gaps.
+- **Covers** keep the year of the version on the playlist, with the original artist and year in `cover_of` and `original_year`.
+- **Genre families** (`genre_family`) group the many detailed genres into a dozen broad ones for the charts. A song with no genre on either source is left blank, never guessed.
+- **Artist country** is citizenship or country of origin from Wikidata, not where an artist is based now.
