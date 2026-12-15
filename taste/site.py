@@ -507,6 +507,27 @@ def song_rows(music: pd.DataFrame) -> str:
 # The page ----------------------------------------------------------------------------
 
 
+def footer(copy: bool = False) -> str:
+    """The footer's content. The copy sits on the coloured triangle, out of the tab order."""
+    tab = ' tabindex="-1"' if copy else ""
+    links = [
+        ("Source on GitHub", REPO),
+        ("The data", f"{REPO}/tree/main/data"),
+        ("Bezel Charts", "https://github.com/ShazMoghaddam/bezel-charts"),
+        ("World Map", "https://github.com/ShazMoghaddam/world-map"),
+        ("Website", WEBSITE),
+        ("LinkedIn", LINKEDIN),
+    ]
+    items = " ".join(f'<a href="{url}"{tab}>{name}</a>' for name, url in links)
+    return (
+        '<div class="wrap foot__in">'
+        "<p>© 2026 Shaz Moghaddam · London</p>"
+        "<p>Data: Wikidata and MusicBrainz (CC0)</p>"
+        f'<p class="foot__links">{items}</p>'
+        "</div>"
+    )
+
+
 def stat(big: str, label: str, colour: str) -> str:
     return (
         f'<li class="stat" style="--c:{colour}"><span class="big">{escape(big)}</span>'
@@ -555,6 +576,8 @@ def build(alts: dict[str, str]) -> None:
         film_rows=film_rows(f["films"]),
         book_rows=book_rows(f["books"]),
         song_rows=song_rows(f["music"]),
+        footer=footer(),
+        footer_copy=footer(copy=True),
         film_count=f["n_films"],
         book_count=f["n_books"],
         song_count=f["n_songs"],

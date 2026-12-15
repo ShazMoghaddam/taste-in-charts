@@ -121,32 +121,30 @@ td small {{ display: block; font-weight: 400; color: var(--sub); margin-top: 3px
 .method li {{ margin: 0 0 10px; }}
 .method p {{ max-width: 720px; }}
 
-/* The footer, split on its diagonal: coral below, lime above. A script copies the
-   content once more for the lime half; each copy is clipped to its own triangle. */
-.foot {{ --coral: #FF8F7A; --lime: #C6F062; position: relative; isolation: isolate; overflow: hidden;
-  background: linear-gradient(to bottom right, var(--lime) 50%, var(--coral) 50%); }}
-.foot__layer {{ --ink: #3B0B10; --ink-2: rgba(59,11,16,.88); --rule: rgba(59,11,16,.22);
-  color: var(--ink-2); clip-path: polygon(100% 0, 100% 100%, 0 100%); }}
-.foot__layer--lime {{ --ink: #1C3000; --ink-2: rgba(28,48,0,.88); --rule: rgba(28,48,0,.22);
-  position: absolute; inset: 0; clip-path: polygon(0 0, 100% 0, 0 100%); }}
-.foot__in {{ display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr)); gap: 32px 48px; padding-top: 64px; padding-bottom: 44px; }}
-.foot__name {{ font: 800 30px/1 var(--serif); color: var(--ink); margin: 0 0 12px; letter-spacing: -.02em; }}
-.foot__lede {{ margin: 0; max-width: 44ch; font-size: 15px; }}
-.foot h2 {{ font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 14px; }}
-.foot ul {{ list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; font-size: 14.5px; }}
-.foot a {{ color: var(--ink); font-weight: 600; text-decoration: none; }}
-.foot a:hover {{ text-decoration: underline; }}
-.foot a:focus-visible {{ outline-color: var(--ink); }}
-.foot__bar {{ display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-top: 18px; padding-bottom: 22px; border-top: 1px solid var(--rule); font-size: 14px; }}
-.foot__bar p {{ margin: 0; }}
+/* Two-tone footer, as on shazmoghaddam.github.io: the page background fills about two
+   thirds, and a bold triangle fills the bottom-right third, cut on a diagonal from the
+   top-right corner to --cut along the bottom. The second layer is a copy clipped to the
+   triangle, so text that reaches it takes the triangle's ink. Screen readers only read
+   the first. Lime on the dark page, coral on the light one. */
+.foot {{ --tri: #FF8F7A; --tri-ink: #141414; --cut: 39%; display: grid; background: var(--bg); border-top: 1px solid var(--line); }}
+@media (prefers-color-scheme: dark) {{ .foot {{ --tri: #C6F062; }} }}
+.foot__layer {{ grid-area: 1 / 1; padding: 48px 0 40px; color: var(--fg); }}
+.foot__layer--tri {{ background: var(--tri); color: var(--tri-ink); clip-path: polygon(100% 0, 100% 100%, var(--cut) 100%); }}
+.foot__in {{ display: flex; flex-direction: column; gap: 6px; }}
+.foot p {{ margin: 0; font: 500 11.5px/1.7 var(--mono); letter-spacing: .14em; text-transform: uppercase; }}
+.foot .foot__links {{ margin-top: 14px; display: flex; flex-wrap: wrap; gap: 4px 18px; }}
+.foot a {{ color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }}
+.foot a:hover {{ border-bottom-width: 2px; }}
+.foot a:focus-visible {{ outline-color: currentColor; }}
+/* The © in a mono font draws much smaller than the letters beside it, so it's scaled up to match. */
+.foot__in p:first-child::first-letter {{ font-size: 1.45em; line-height: 0; }}
 
 @media (max-width: 960px) {{
   .sec {{ grid-template-columns: 1fr; gap: 24px; padding-top: 52px; padding-bottom: 52px; }}
   .intro {{ position: static; }}
-  .foot__in {{ grid-template-columns: 1fr 1fr; }}
-  .foot__about {{ grid-column: 1 / -1; }}
 }}
 @media (max-width: 560px) {{
+  .foot p {{ letter-spacing: .06em; font-size: 11px; }}
   .grid {{ grid-template-columns: 1fr; }}
   .map iframe {{ height: 450px; }}
   .countries li {{ grid-template-columns: 1fr repeat(3, 52px); }}
@@ -307,49 +305,11 @@ td small {{ display: block; font-weight: 400; color: var(--sub); margin-top: 3px
 </main>
 
 <footer class="foot">
-<div class="foot__layer">
-<div class="wrap foot__in">
-<div class="foot__about">
-<p class="foot__name">Taste in Charts</p>
-<p class="foot__lede">A personal almanac of films, books and songs, by Shaz Moghaddam, a Python developer and data scientist in London.</p>
-</div>
-<div>
-<h2>Project</h2>
-<ul>
-<li><a href="{repo}">Source on GitHub</a></li>
-<li><a href="{repo}/tree/main/data">The data</a></li>
-<li><a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a></li>
-<li><a href="https://github.com/ShazMoghaddam/world-map">World Map</a></li>
-</ul>
-</div>
-<div>
-<h2>Shaz Moghaddam</h2>
-<ul>
-<li><a href="{website}">Website</a></li>
-<li><a href="{linkedin}">LinkedIn</a></li>
-<li><a href="https://github.com/ShazMoghaddam">GitHub</a></li>
-</ul>
-</div>
-</div>
-<div class="wrap foot__bar">
-<p>Created by <a href="{website}">Shaz Moghaddam</a> · London</p>
-<p>Data: Wikidata and MusicBrainz (CC0)</p>
-</div>
-</div>
+<div class="foot__layer">{footer}</div>
+<div class="foot__layer foot__layer--tri" aria-hidden="true">{footer_copy}</div>
 </footer>
 
 <script>
-// The footer's lime half shows a copy of its content. Screen readers and keyboards
-// only meet the real one; the copy's links still work for a mouse or a tap.
-(() => {{
-  const layer = document.querySelector('.foot__layer');
-  const copy = layer.cloneNode(true);
-  copy.classList.add('foot__layer--lime');
-  copy.setAttribute('aria-hidden', 'true');
-  copy.querySelectorAll('a').forEach(a => a.setAttribute('tabindex', '-1'));
-  layer.after(copy);
-}})();
-
 // Shade the World Map by how many films, books and artists each country gives,
 // and match its theme to the page.
 (() => {{
