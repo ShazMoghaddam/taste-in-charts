@@ -1,0 +1,39 @@
+{
+  "options": {
+    "color": [
+      "#B3261E",
+      "#D9952B",
+      "#7A1F3D",
+      "#E0662E",
+      "#9C6B1F",
+      "#5C2A1E",
+      "#C94F6D"
+    ],
+    "heading": "Films by decade",
+    "labels": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "showValues": true,
+    "theme": "light",
+    "values": [
+      [
+        1,
+        2,
+        4,
+        17,
+        23,
+        15,
+        2
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

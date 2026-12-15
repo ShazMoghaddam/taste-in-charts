@@ -1,0 +1,21 @@
+{
+  "options": {
+    "color": [
+      "#4FC3C8",
+      "#F2C063"
+    ],
+    "heading": "Fiction or not",
+    "labels": [
+      "Non-fiction",
+      "Fiction"
+    ],
+    "theme": "dark",
+    "values": [
+      31,
+      2
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "pie"
+}

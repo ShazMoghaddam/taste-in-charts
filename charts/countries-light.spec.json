@@ -1,0 +1,71 @@
+{
+  "options": {
+    "color": [
+      "#B3261E",
+      "#0F7C80",
+      "#D6247A"
+    ],
+    "heading": "Where it all comes from · top 10 countries",
+    "horizontal": true,
+    "labels": [
+      "United States",
+      "United Kingdom",
+      "Iran",
+      "France",
+      "Germany",
+      "Canada",
+      "Ireland",
+      "Sweden",
+      "Switzerland",
+      "Australia"
+    ],
+    "series": [
+      "Films",
+      "Books",
+      "Artists"
+    ],
+    "stacked": true,
+    "theme": "light",
+    "values": [
+      [
+        55,
+        14,
+        4,
+        4,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        6,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        3,
+        0
+      ],
+      [
+        55,
+        37,
+        10,
+        3,
+        0,
+        4,
+        1,
+        1,
+        0,
+        2
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

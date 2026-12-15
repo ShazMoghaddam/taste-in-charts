@@ -14,6 +14,9 @@ dependencies = [
   "pandas>=2.2",
   "requests>=2.32",
   "pyyaml>=6.0",
+  # Pinned: a new version can change how the charts look. Dependabot raises it,
+  # and the Redraw charts workflow redraws the charts on that pull request.
+  "bezel-charts==1.17.0",
 ]
 
 [project.optional-dependencies]
@@ -25,6 +28,9 @@ Repository = "https://github.com/ShazMoghaddam/taste-in-charts"
 
 [tool.setuptools]
 packages = ["taste"]
+
+[tool.setuptools.package-data]
+taste = ["templates/*.html"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

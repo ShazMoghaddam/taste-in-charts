@@ -1,0 +1,48 @@
+{
+  "options": {
+    "color": [
+      "#FF4FA3",
+      "#5B9BFF",
+      "#A3E635",
+      "#B388FF",
+      "#22D3EE",
+      "#FF8A3D",
+      "#F472B6",
+      "#818CF8",
+      "#FF4FA3",
+      "#5B9BFF",
+      "#A3E635"
+    ],
+    "heading": "Music by genre",
+    "labels": [
+      "Hip-hop",
+      "Rock",
+      "Electronic and dance",
+      "Persian pop",
+      "Pop",
+      "R&B and soul",
+      "Persian hip-hop",
+      "Latin and world",
+      "Folk and country",
+      "Other",
+      "Reggae and dancehall"
+    ],
+    "theme": "dark",
+    "values": [
+      35,
+      33,
+      28,
+      28,
+      22,
+      19,
+      11,
+      5,
+      4,
+      2,
+      2
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "treemap"
+}

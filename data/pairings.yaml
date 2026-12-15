@@ -1,0 +1,27 @@
+# Films that pair with books: an editorial section, not data. Each pair shares
+# an idea, and the note says which. Titles must match the lists exactly
+# (the tests check), so a renamed film or book can't leave a pair behind.
+
+- film: Papillon
+  book: Man's Search for Meaning
+  note: Two men held in brutal camps, and what keeps a person going when everything else is taken away.
+
+- film: Awakenings
+  book: It's All in Your Head
+  note: Both start in a neurologist's clinic, with patients whose illness doesn't fit what the textbooks expect.
+
+- film: A Beautiful Mind
+  book: Thinking, Fast and Slow
+  note: John Nash and Daniel Kahneman both won the Nobel prize in economics, for very different ideas about how people decide.
+
+- film: Good Will Hunting
+  book: Mastery
+  note: Raw talent only goes so far. Both are about the mentor and the years of practice that turn a gift into a craft.
+
+- film: The Wolf of Wall Street
+  book: The Concise Laws of Human Nature
+  note: Charm, persuasion and the darker side of human nature, from the sales floor and from the page.
+
+- film: Marriage Story
+  book: The Book You Wish Your Parents Had Read
+  note: How the way parents treat each other shapes the children caught between them.

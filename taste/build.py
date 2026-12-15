@@ -112,7 +112,7 @@ def songs(f: Fetcher, mbf: Fetcher) -> tuple[pd.DataFrame, pd.DataFrame]:
         items.iterrows(), matches.iterrows(), facts.iterrows(), strict=True
     ):
         listed = split_names(item["artists"])
-        credited = [c["name"] for c in s["mb_credits"]]
+        credited = [CREDIT_ALIASES.get(c["name"], c["name"]) for c in s["mb_credits"]]
         featured = list(
             dict.fromkeys(n for n in listed[1:] + credited[1:] if n.lower() != listed[0].lower())
         )
@@ -194,6 +194,12 @@ def shaz_knowledge(table: pd.DataFrame, keys: list[str]) -> pd.DataFrame:
             table.at[i, "decade"], table.at[i, "decade_source"] = decade, "estimate"
     return table
 
+
+CREDIT_ALIASES = {
+    # MusicBrainz credits some songs under an artist's newer name. Use the name
+    # on Spotify, so one artist isn't counted twice.
+    "Ye": "Kanye West",
+}
 
 LANGUAGE_NAMES = {"African-American English": "English"}
 

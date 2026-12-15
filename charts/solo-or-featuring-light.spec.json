@@ -1,0 +1,21 @@
+{
+  "options": {
+    "color": [
+      "#D6247A",
+      "#2563EB"
+    ],
+    "heading": "Solo or featuring",
+    "labels": [
+      "Solo",
+      "Featuring"
+    ],
+    "theme": "light",
+    "values": [
+      141,
+      52
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

@@ -1,0 +1,34 @@
+{
+  "options": {
+    "color": [
+      "#FF4FA3",
+      "#5B9BFF",
+      "#A3E635",
+      "#B388FF",
+      "#22D3EE",
+      "#FF8A3D"
+    ],
+    "heading": "Songs not in English",
+    "labels": [
+      "Persian",
+      "Spanish",
+      "French",
+      "Portuguese",
+      "Turkish",
+      "Arabic"
+    ],
+    "max": 193,
+    "theme": "dark",
+    "values": [
+      39,
+      5,
+      1,
+      1,
+      1,
+      1
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "progress"
+}

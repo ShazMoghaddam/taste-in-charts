@@ -20,14 +20,16 @@ films:
   Far from the Madding Crowd:
     lead_actors: Carey Mulligan; Matthias Schoenaerts; Michael Sheen
     source: https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd_(2015_film)
-  # Wikidata gives 2014 (its production year); it premiered at the Fajr Film
-  # Festival in 2016.
   # Based on real events that Wikidata doesn't record.
   American Made:
     true_story: true
     source: https://en.wikipedia.org/wiki/American_Made_(film)
+  # Also based on real events (Oliver Sacks's memoir). Wikidata lists a second
+  # director, who isn't credited on the film.
   Awakenings:
     true_story: true
+    directors: Penny Marshall
+    director_countries: United States
     source: https://en.wikipedia.org/wiki/Awakenings
   The Bank Job:
     true_story: true
@@ -35,6 +37,8 @@ films:
   The Great Escape:
     true_story: true
     source: https://en.wikipedia.org/wiki/The_Great_Escape_(film)
+  # Wikidata gives 2014 (its production year); it premiered at the Fajr Film
+  # Festival in 2016.
   Life and a Day:
     year: 2016
     lead_actors: Payman Maadi; Navid Mohammadzadeh; Parinaz Izadyar
@@ -176,6 +180,12 @@ music:
     original_year: 2010
     original_wikidata: Q1710029
     source: https://www.wikidata.org/wiki/Q1710029
+
+  # MusicBrainz credits this song to a different Sonique (a Spanish act). The
+  # singer of It Feels So Good is Sonique from London.
+  It Feels So Good | Sonique:
+    artist_country: United Kingdom
+    source: https://en.wikipedia.org/wiki/Sonique_(musician)
 
   # Songs not in English. Wikidata gives a song's language for some songs; for
   # the rest the default is English on "Play list" and Persian on "Irani".

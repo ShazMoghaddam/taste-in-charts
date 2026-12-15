@@ -1,0 +1,43 @@
+{
+  "options": {
+    "color": [
+      "#7C3AED",
+      "#5E9A0D"
+    ],
+    "heading": "Persian songs: classic and new wave",
+    "labels": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "series": [
+      "Classic (pop)",
+      "New wave (hip-hop)"
+    ],
+    "theme": "light",
+    "values": [
+      [
+        1,
+        4,
+        6,
+        4,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

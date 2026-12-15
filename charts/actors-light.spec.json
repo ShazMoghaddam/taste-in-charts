@@ -1,0 +1,39 @@
+{
+  "options": {
+    "color": [
+      "#B3261E",
+      "#D9952B",
+      "#7A1F3D",
+      "#E0662E",
+      "#9C6B1F",
+      "#5C2A1E",
+      "#C94F6D",
+      "#8A4B2A"
+    ],
+    "heading": "Actors who keep coming up · films",
+    "labels": [
+      "Leonardo DiCaprio",
+      "Tom Cruise",
+      "Tom Hanks",
+      "Russell Crowe",
+      "Brad Pitt",
+      "Cameron Diaz",
+      "Robert De Niro",
+      "Matt Damon"
+    ],
+    "theme": "light",
+    "values": [
+      8,
+      5,
+      5,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "pictogram"
+}

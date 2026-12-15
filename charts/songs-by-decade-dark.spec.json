@@ -1,0 +1,47 @@
+{
+  "options": {
+    "color": [
+      "#FF4FA3",
+      "#5B9BFF"
+    ],
+    "heading": "Songs by decade",
+    "labels": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "series": [
+      "Play list",
+      "Irani"
+    ],
+    "stacked": true,
+    "theme": "dark",
+    "values": [
+      [
+        5,
+        15,
+        9,
+        17,
+        56,
+        39,
+        10
+      ],
+      [
+        0,
+        1,
+        4,
+        6,
+        7,
+        3,
+        9
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "area"
+}
