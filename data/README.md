@@ -10,6 +10,7 @@ Everything here starts from three hand-picked lists and is built by scripts from
 | `review/matches.md` | The matches as a table to check by eye, with links to Wikidata |
 | `overrides.yaml` | Hand-checked facts that fix or fill in the sources, each with a source link |
 | `descriptions.yaml` | A one-line description of every film and book, written for this project, and each book's theme |
+| `pairings.yaml` | The report's "films and books that pair" section: editorial, matched by hand, not data |
 | `processed/` | The clean tables the report reads: `films.csv`, `books.csv`, `music.csv`, `artists.csv` |
 | `review/films.md` | Each film's director and lead actors, to check by eye |
 | `cache/` | Saved Wikidata and MusicBrainz answers (git-ignored). Delete it, or pass `--refresh`, to ask again |
@@ -63,3 +64,12 @@ A few rules worth knowing:
 - **Awards:** films carry Oscar wins and nominations from Wikidata, which records them fully. Other awards on Wikidata (BAFTAs, Grammys) are too patchy to chart fairly: Lose Yourself, for example, has none recorded despite winning two Grammys. So they're kept as text in `awards` but not counted or charted.
 - **Book years** are the first publication in the original language. Where only a translation's year could be found, `year_note` says so.
 - **Book themes** (`theme`) are our own grouping for the themes chart, not a source's.
+- **Artist names** follow Spotify. Where MusicBrainz credits an artist under another name (Ye for Kanye West), the Spotify name is used, so no one is counted twice.
+
+## Drawing the charts and the report
+
+```bash
+python -m taste.report    # charts/ and docs/index.html, from processed/
+```
+
+It needs no network, so CI runs it too and fails if the committed charts or page don't match the data. Every number on the page is worked out from `processed/`, so after a change to a list, run `data/match.py`, `data/build.py`, then this.

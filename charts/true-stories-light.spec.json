@@ -1,0 +1,19 @@
+{
+  "options": {
+    "color": [
+      "#B3261E"
+    ],
+    "heading": "Films based on true stories",
+    "labels": [
+      "True stories"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      34
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "ring"
+}

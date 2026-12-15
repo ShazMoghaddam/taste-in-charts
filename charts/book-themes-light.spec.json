@@ -1,0 +1,33 @@
+{
+  "options": {
+    "color": [
+      "#0F7C80"
+    ],
+    "heading": "What the books are about",
+    "labels": [
+      "Calm",
+      "Meaning",
+      "Mindset",
+      "Psychology",
+      "Relationships",
+      "Society",
+      "Fiction"
+    ],
+    "showValues": true,
+    "theme": "light",
+    "values": [
+      [
+        7,
+        7,
+        7,
+        5,
+        3,
+        2,
+        2
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "radar"
+}

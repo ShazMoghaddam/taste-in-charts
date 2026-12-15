@@ -1,0 +1,54 @@
+{
+  "options": {
+    "color": [
+      "#B3261E",
+      "#D9952B",
+      "#7A1F3D",
+      "#E0662E",
+      "#9C6B1F",
+      "#5C2A1E",
+      "#C94F6D",
+      "#8A4B2A"
+    ],
+    "heading": "Oscars won, against nominations",
+    "labels": [
+      "Titanic",
+      "Forrest Gump",
+      "Saving Private Ryan",
+      "Rain Man",
+      "A Beautiful Mind",
+      "The Departed",
+      "Good Will Hunting",
+      "Manchester by the Sea"
+    ],
+    "max": 14,
+    "series": [
+      "Won",
+      "Nominated"
+    ],
+    "targets": [
+      14,
+      13,
+      11,
+      8,
+      8,
+      5,
+      8,
+      6
+    ],
+    "theme": "light",
+    "values": [
+      11,
+      6,
+      5,
+      4,
+      4,
+      4,
+      2,
+      2
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bullet"
+}

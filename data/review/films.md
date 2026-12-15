@@ -62,7 +62,7 @@ The first three cast members as Wikidata lists them (billing order), with hand f
 | Stuart: A Life Backwards | 2007 | David Attwood | Benedict Cumberbatch; Tom Hardy; Nicola Duffett |  |
 | A Beautiful Mind | 2001 | Ron Howard | Russell Crowe; Ed Harris; Jennifer Connelly |  |
 | The Fighter | 2010 | David O. Russell | Mark Wahlberg; Christian Bale; Amy Adams |  |
-| Awakenings | 1990 | Penny Marshall; Alain Cuniot | Robert De Niro; Robin Williams; Julie Kavner |  |
+| Awakenings | 1990 | Penny Marshall | Robert De Niro; Robin Williams; Julie Kavner | yes |
 | The Firm | 1993 | Sydney Pollack | Tom Cruise; Jeanne Tripplehorn; Gene Hackman |  |
 | Scarface | 1983 | Brian De Palma | Al Pacino; Steven Bauer; Michelle Pfeiffer | yes |
 | Mum's Guest | 2004 | Dariush Mehrjui | Golab Adineh; Amin Hayai; Parsa Pirouzfar |  |

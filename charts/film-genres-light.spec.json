@@ -1,0 +1,43 @@
+{
+  "options": {
+    "color": [
+      "#B3261E",
+      "#D9952B",
+      "#7A1F3D",
+      "#E0662E",
+      "#9C6B1F",
+      "#5C2A1E",
+      "#C94F6D",
+      "#8A4B2A"
+    ],
+    "heading": "Genres beyond drama · films",
+    "horizontal": true,
+    "labels": [
+      "Crime",
+      "Biographical",
+      "Thriller",
+      "Romance",
+      "Action",
+      "War",
+      "Comedy",
+      "Comedy drama"
+    ],
+    "showValues": true,
+    "theme": "light",
+    "values": [
+      [
+        18,
+        17,
+        12,
+        10,
+        9,
+        7,
+        7,
+        7
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

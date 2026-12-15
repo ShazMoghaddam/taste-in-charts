@@ -1,0 +1,136 @@
+{
+  "options": {
+    "color": [
+      "#D6247A"
+    ],
+    "heading": "The tightest circle of artists · songs together",
+    "labels": [
+      "Mehrad Hidden",
+      "Saman Wilson",
+      "Sohrab Mj",
+      "Behzad Leito",
+      "Ali K",
+      "Limit",
+      "Sijal",
+      "poobon",
+      "KAVIANO"
+    ],
+    "rows": [
+      "Mehrad Hidden",
+      "Saman Wilson",
+      "Sohrab Mj",
+      "Behzad Leito",
+      "Ali K",
+      "Limit",
+      "Sijal",
+      "poobon",
+      "KAVIANO"
+    ],
+    "showValues": true,
+    "theme": "light",
+    "values": [
+      [
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

@@ -1,0 +1,38 @@
+{
+  "options": {
+    "color": [
+      "#C1583A"
+    ],
+    "heading": "When the books came out",
+    "labels": [
+      "1940s",
+      "1950s",
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "showValues": true,
+    "straight": true,
+    "theme": "light",
+    "values": [
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        4,
+        15,
+        8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "area"
+}
