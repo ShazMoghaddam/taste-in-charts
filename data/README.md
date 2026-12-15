@@ -4,11 +4,12 @@ Everything here starts from three hand-picked lists and is built by scripts from
 
 | Folder or file | What it holds |
 | --- | --- |
-| `lists/` | The titles as picked: films (from my diary), books (from my diary) and songs (from two Spotify playlists, "Play list" and "Irani") |
+| `lists/` | The titles as picked: films and books from my diary, songs from my two Spotify playlists ("Play list" and "Irani"). Films list the year, which fixes the version where a title was remade (Papillon is the 1973 film); books list the author |
 | `pins.yaml` | Hand decisions about Wikidata IDs. These always win over the automatic match |
 | `ids/` | The Wikidata ID matched to each title, with a confidence |
 | `review/matches.md` | The matches as a table to check by eye, with links to Wikidata |
 | `overrides.yaml` | Hand-checked facts that fix or fill in the sources, each with a source link |
+| `descriptions.yaml` | A one-line description of every film and book, written for this project, and each book's theme |
 | `processed/` | The clean tables the report reads: `films.csv`, `books.csv`, `music.csv`, `artists.csv` |
 | `review/films.md` | Each film's director and lead actors, to check by eye |
 | `cache/` | Saved Wikidata and MusicBrainz answers (git-ignored). Delete it, or pass `--refresh`, to ask again |
@@ -58,3 +59,7 @@ A few rules worth knowing:
 - **Covers** keep the year of the version on the playlist, with the original artist and year in `cover_of` and `original_year`.
 - **Genre families** (`genre_family`) group the many detailed genres into a dozen broad ones for the charts. A song with no genre on either source is left blank, never guessed.
 - **Artist country** is citizenship or country of origin from Wikidata, not where an artist is based now.
+- **True stories:** a film counts as a true story if Wikidata calls it a biographical film or a docudrama, or its main subject is a real person. A film merely set during real events (Titanic) doesn't count. A few true stories Wikidata misses are added in `overrides.yaml`, and `true_story_basis` says why each one counts.
+- **Awards:** films carry Oscar wins and nominations from Wikidata, which records them fully. Other awards on Wikidata (BAFTAs, Grammys) are too patchy to chart fairly: Lose Yourself, for example, has none recorded despite winning two Grammys. So they're kept as text in `awards` but not counted or charted.
+- **Book years** are the first publication in the original language. Where only a translation's year could be found, `year_note` says so.
+- **Book themes** (`theme`) are our own grouping for the themes chart, not a source's.

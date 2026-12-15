@@ -22,6 +22,19 @@ films:
     source: https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd_(2015_film)
   # Wikidata gives 2014 (its production year); it premiered at the Fajr Film
   # Festival in 2016.
+  # Based on real events that Wikidata doesn't record.
+  American Made:
+    true_story: true
+    source: https://en.wikipedia.org/wiki/American_Made_(film)
+  Awakenings:
+    true_story: true
+    source: https://en.wikipedia.org/wiki/Awakenings
+  The Bank Job:
+    true_story: true
+    source: https://en.wikipedia.org/wiki/The_Bank_Job
+  The Great Escape:
+    true_story: true
+    source: https://en.wikipedia.org/wiki/The_Great_Escape_(film)
   Life and a Day:
     year: 2016
     lead_actors: Payman Maadi; Navid Mohammadzadeh; Parinaz Izadyar
@@ -32,6 +45,111 @@ books:
   The Boy in the Striped Pyjamas:
     language: English
     source: https://en.wikipedia.org/wiki/The_Boy_in_the_Striped_Pyjamas
+  # Wikidata has only Francesc Miralles; the book is co-written.
+  Ikigai:
+    author: Héctor García; Francesc Miralles
+    source: https://en.wikipedia.org/wiki/Ikigai
+  # The pinned item is a 2007 edition; the book came out in 2006.
+  Mindset:
+    year: 2006
+    source: https://www.wikidata.org/wiki/Q118903178
+  Notes on a Nervous Planet:
+    year: 2018
+    source: https://www.readthistwice.com/book/notes-on-a-nervous-planet
+  # Wikidata gives no genre for the novel.
+  The Kite Runner:
+    kind: fiction
+    source: https://en.wikipedia.org/wiki/The_Kite_Runner
+
+  # Books that aren't on Wikidata. "year" is the first publication in the
+  # original language where that's known; year_note says when it isn't.
+  "The School of Life: An Emotional Education":
+    author_countries: Switzerland; United Kingdom
+    year: 2019
+    language: English
+    source: https://thebookseller.com/news/hamish-hamilton-publishes-de-bottons-emotional-education-1022541
+  Feel the Fear and Do It Anyway:
+    author_countries: United States
+    year: 1987
+    language: English
+    source: https://en.wikipedia.org/wiki/Susan_Jeffers_(psychologist)
+  Man's Search for Himself:
+    author_countries: United States
+    year: 1953
+    language: English
+    source: https://www.encyclopedia.com/people/medicine/psychology-and-psychiatry-biographies/rollo-may
+  The Art of the Good Life:
+    author_countries: Switzerland
+    year: 2017
+    language: German
+    source: https://buecher.de/artikel/buch/the-art-of-the-good-life/48689657
+  The Book You Wish Your Parents Had Read:
+    author_countries: United Kingdom
+    year: 2019
+    language: English
+    source: https://www.waterstones.com/book/9780241250990
+  # Full title: Hard Easy: A Get-Real Guide for Getting the Life You Want.
+  Hard and Easy:
+    author: Arthur F. Coombs III
+    author_countries: United States
+    year: 2020
+    language: English
+    source: https://www.forewordreviews.com/reviews/hard-easy-review.pdf
+  The French Art of Not Trying Too Hard:
+    author_countries: France
+    year: 2020
+    year_note: English edition; the French original's year wasn't found
+    language: French
+    source: https://www.libraryjournal.com/review/the-french-art-of-not-trying-too-hard
+  Calm:
+    author_countries: United Kingdom
+    year: 2016
+    language: English
+    source: https://www.goodreads.com/work/editions/53075921-calm-educate-yourself-in-the-art-of-remaining-calm-and-learn-how-to-de
+  It's All in Your Head:
+    author_countries: Ireland
+    language: English
+    source: https://en.wikipedia.org/wiki/It%27s_All_in_Your_Head_(book)
+  When:
+    author_countries: United States
+    year: 2018
+    language: English
+    source: https://kirkusreviews.com/book-reviews/daniel-h-pink/when-pink/print
+  Small Pleasures:
+    author_countries: United Kingdom
+    year: 2016
+    language: English
+    source: https://lovereading.co.uk/extract/26478/The-School-of-Life-Small-Pleasures-by-The-School-of-Life.html
+  A Simpler Life:
+    author_countries: United Kingdom
+    year: 2022
+    language: English
+    source: https://www.goodreads.com/book/show/59692890
+  The Practice of Not Thinking:
+    author_countries: Japan
+    year: 2021
+    year_note: English edition; first published in Japanese
+    language: Japanese
+    source: https://www.penguin.com.au/books/the-practice-of-not-thinking-9780141994611
+  # From the Reflections series of pocket books (Aarhus University Press).
+  Calm (Copenhagen):
+    author: Iben Have
+    author_countries: Denmark
+    year: 2023
+    year_note: English edition (Reflections series); first published in Danish as Ro
+    language: Danish
+    source: https://en.unipress.dk/udgivelser/c/calm/
+  Philosophy of the Home:
+    author_countries: Italy
+    year: 2021
+    language: Italian
+    source: https://issuu.com/smakprov/docs/9781802061017
+  The Concise Laws of Human Nature:
+    author_countries: United States
+    year: 2020
+    year_note: Concise edition of The Laws of Human Nature (2018)
+    language: English
+    source: https://profilebooks.com/wp-content/uploads/wpallimport/files/PDFs/9781788161565_preview.pdf
 
 music:
   # Covers: the playlist has a later version. The year shown is the version's;

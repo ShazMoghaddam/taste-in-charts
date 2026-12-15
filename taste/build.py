@@ -12,6 +12,8 @@ from, so a chart can be traced back to a source.
 
 from __future__ import annotations
 
+import re
+
 import pandas as pd
 import yaml
 
@@ -47,18 +49,45 @@ def apply(table: pd.DataFrame, kind: str, keys: list[str]) -> pd.DataFrame:
     return table
 
 
+def descriptions(kind: str) -> dict[str, dict]:
+    data = yaml.safe_load((DATA / "descriptions.yaml").read_text(encoding="utf-8")) or {}
+    return data.get(kind) or {}
+
+
 def films(f: Fetcher) -> pd.DataFrame:
     table = works.films(f)
     table["year_source"] = "wikidata"
+    stories = works.true_stories(f, table["wikidata"].tolist())
+    table["true_story"] = table["wikidata"].isin(stories.keys())
+    table["true_story_basis"] = table["wikidata"].map(stories).fillna("")
+    table["description"] = table["title"].map(lambda t: descriptions("films")[t]["description"])
     table = apply(table, "films", table["title"].tolist())
+    table.loc[
+        table["override_source"].str.contains("wikipedia")
+        & table["true_story"].eq(True)
+        & table["true_story_basis"].eq(""),
+        "true_story_basis",
+    ] = "based on real events"
     for key, fields in overrides("films").items():
         if "year" in fields:
             table.loc[table["title"] == key, "year_source"] = "override"
     return table
 
 
+def is_fiction(genres: str) -> bool:
+    """'novel' or 'fiction', but not 'non-fiction'."""
+    g = genres.lower()
+    return "novel" in g or bool(re.search(r"(?<!non-)(?<!non)fiction", g))
+
+
 def books(f: Fetcher) -> pd.DataFrame:
-    table = works.books(f)
+    table = works.books(f).fillna("")
+    genres = table.get("genres", pd.Series("", index=table.index)).str.lower()
+    table["kind"] = ["fiction" if is_fiction(g) else "non-fiction" for g in genres]
+    # The original language: Wikidata lists translations' languages too.
+    table["language"] = table["language"].map(lambda v: str(v).split("; ")[0])
+    table["description"] = table["title"].map(lambda t: descriptions("books")[t]["description"])
+    table["theme"] = table["title"].map(lambda t: descriptions("books")[t]["theme"])
     table = apply(table, "books", table["title"].tolist())
     return table
 

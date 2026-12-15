@@ -57,3 +57,23 @@ def test_decades_follow_the_year_or_are_marked_as_estimates():
     expected = music.loc[dated, "year"].str[:3] + "0s"
     assert music.loc[dated, "decade"].eq(expected).all()
     assert music.loc[~dated & music["decade"].ne(""), "decade_source"].eq("estimate").all()
+
+
+@pytest.mark.parametrize("kind", ["films", "books"])
+def test_every_film_and_book_has_a_short_description(kind):
+    descriptions = load(kind)["description"]
+    assert descriptions.ne("").all()
+    assert descriptions.str.len().le(120).all(), "keep descriptions to one short line"
+
+
+def test_true_stories_say_why():
+    films = load("films")
+    true = films["true_story"] == "True"
+    assert films.loc[true, "true_story_basis"].ne("").all()
+    assert films.loc[~true, "true_story_basis"].eq("").all()
+
+
+def test_every_book_has_a_theme_and_a_kind():
+    books = load("books")
+    assert books["theme"].ne("").all()
+    assert books["kind"].isin({"fiction", "non-fiction"}).all()

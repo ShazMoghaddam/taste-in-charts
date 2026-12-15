@@ -80,14 +80,14 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | none | Man's Search for Himself | Rollo May |  |  |  |  |
 | none | The Art of the Good Life | Rolf Dobelli |  |  |  |  |
 | none | The Book You Wish Your Parents Had Read | Philippa Perry |  |  |  |  |
-| none | Hard and Easy |  |  |  |  |  |
+| none | Hard and Easy | Arthur F. Coombs III |  |  |  |  |
 | none | The French Art of Not Trying Too Hard | Ollivier Pourriol |  |  |  |  |
 | none | Calm | The School of Life |  |  |  |  |
 | none | When | Daniel H. Pink |  |  |  |  |
 | none | Small Pleasures | The School of Life |  |  |  |  |
 | none | A Simpler Life | The School of Life |  |  |  |  |
 | none | The Practice of Not Thinking | Ryunosuke Koike |  |  |  |  |
-| none | Calm (Copenhagen) |  |  |  |  |  |
+| none | Calm (Copenhagen) | Iben Have |  |  |  |  |
 | none | Philosophy of the Home | Emanuele Coccia |  |  |  |  |
 | none | Stoicism |  |  |  |  |  |
 | none | The Concise Laws of Human Nature | Robert Greene |  |  |  |  |
@@ -109,7 +109,7 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | Factfulness | Hans Rosling | Factfulness | 2018 | Anna Rosling Rönnlund; Hans Rosling; Ola Rosling | [Q55611401](https://www.wikidata.org/wiki/Q55611401) |
 | sure | Mastery | Robert Greene | Mastery | 2012 | Robert Greene | [Q6785515](https://www.wikidata.org/wiki/Q6785515) |
 
-## Music (186: 126 sure, 3 pinned, 0 check, 57 none)
+## Music (193: 133 sure, 3 pinned, 0 check, 57 none)
 
 |  | title | artists | wikidata_label | wikidata_year | wikidata_people | Wikidata |
 |---|---|---|---|---|---|---|
@@ -179,7 +179,7 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | American Boy | Estelle; Kanye West | American Boy | 2008 | Estelle | [Q463619](https://www.wikidata.org/wiki/Q463619) |
 | sure | Black and Yellow | Wiz Khalifa | Black and Yellow | 2010 | Wiz Khalifa | [Q168183](https://www.wikidata.org/wiki/Q168183) |
 | sure | SexyBack | Justin Timberlake; Timbaland | SexyBack | 2006 | Justin Timberlake | [Q928089](https://www.wikidata.org/wiki/Q928089) |
-| sure | Gimme More | Britney Spears | Gimme More | 2007 | Britney Spears | [Q124356214](https://www.wikidata.org/wiki/Q124356214) |
+| sure | Gimme More | Britney Spears | Gimme More | 2007 | Britney Spears | [Q380181](https://www.wikidata.org/wiki/Q380181) |
 | sure | S&M | Rihanna | S&M | 2011 | Rihanna | [Q830734](https://www.wikidata.org/wiki/Q830734) |
 | sure | My Love | Justin Timberlake; T.I. | My Love | 2006 | Justin Timberlake | [Q577182](https://www.wikidata.org/wiki/Q577182) |
 | sure | Summer Love | Justin Timberlake | Summer Love | 2007 | Justin Timberlake | [Q1048074](https://www.wikidata.org/wiki/Q1048074) |
@@ -188,11 +188,11 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | Lose Yourself | Eminem | Lose Yourself | 2002 | Eminem | [Q957616](https://www.wikidata.org/wiki/Q957616) |
 | sure | Still D.R.E. | Dr. Dre; Snoop Dogg | Still D.R.E. | 1999 | Dr. Dre | [Q370983](https://www.wikidata.org/wiki/Q370983) |
 | sure | Stronger | Kanye West | Stronger | 2007 | Kanye West | [Q2018005](https://www.wikidata.org/wiki/Q2018005) |
-| sure | Womanizer | Britney Spears | Womanizer | 2008 | Britney Spears | [Q124354362](https://www.wikidata.org/wiki/Q124354362) |
+| sure | Womanizer | Britney Spears | Womanizer | 2008 | Britney Spears | [Q323991](https://www.wikidata.org/wiki/Q323991) |
 | sure | If U Seek Amy | Britney Spears | If U Seek Amy | 2008 | Britney Spears | [Q75752285](https://www.wikidata.org/wiki/Q75752285) |
-| sure | Circus | Britney Spears | Circus | 2008 | Britney Spears | [Q124354511](https://www.wikidata.org/wiki/Q124354511) |
+| sure | Circus | Britney Spears | Circus | 2008 | Britney Spears | [Q681319](https://www.wikidata.org/wiki/Q681319) |
 | sure | Disturbia | Rihanna | Disturbia | 2008 | Rihanna | [Q853621](https://www.wikidata.org/wiki/Q853621) |
-| sure | Piece of Me | Britney Spears | Piece of Me | 2007 | Britney Spears | [Q124356395](https://www.wikidata.org/wiki/Q124356395) |
+| sure | Piece of Me | Britney Spears | Piece of Me | 2007 | Britney Spears | [Q717044](https://www.wikidata.org/wiki/Q717044) |
 | sure | Poker Face | Lady Gaga | Poker Face | 2008 | Lady Gaga | [Q153029](https://www.wikidata.org/wiki/Q153029) |
 | sure | Just Dance | Lady Gaga; Colby O'Donis | Just Dance | 2008 | Lady Gaga | [Q189007](https://www.wikidata.org/wiki/Q189007) |
 | sure | Cigarette Daydreams | Cage The Elephant | Cigarette Daydreams | 2014 | Cage the Elephant | [Q19877784](https://www.wikidata.org/wiki/Q19877784) |
@@ -220,7 +220,7 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | Live Forever | Oasis | Live Forever | 1994 | Oasis | [Q769355](https://www.wikidata.org/wiki/Q769355) |
 | sure | Numb | Linkin Park | Numb | 2003 | Linkin Park | [Q19973](https://www.wikidata.org/wiki/Q19973) |
 | sure | In the End | Linkin Park | In the End | 2001 | Linkin Park | [Q20003](https://www.wikidata.org/wiki/Q20003) |
-| sure | Bohemian Rhapsody | Queen | Bohemian Rhapsody | 1975 | Queen | [Q187745](https://www.wikidata.org/wiki/Q187745) |
+| sure | Bohemian Rhapsody | Queen | Bohemian Rhapsody / I’m in Love With My Car | 1975 | Queen | [Q76606947](https://www.wikidata.org/wiki/Q76606947) |
 | sure | Stan | Eminem; Dido | Stan | 2000 | Eminem | [Q312122](https://www.wikidata.org/wiki/Q312122) |
 | sure | Paranoid | Black Sabbath | Paranoid | 1970 | Black Sabbath | [Q910912](https://www.wikidata.org/wiki/Q910912) |
 | sure | Paradise City | Guns N' Roses | Paradise City | 1987 | Guns N' Roses | [Q843032](https://www.wikidata.org/wiki/Q843032) |
@@ -235,7 +235,7 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | DARE | Gorillaz; Shaun Ryder; Roses Gabor | Dare | 2005 | Gorillaz | [Q2736561](https://www.wikidata.org/wiki/Q2736561) |
 | sure | Stylo | Gorillaz; Bobby Womack; Mos Def | Stylo | 2010 | Gorillaz | [Q2717279](https://www.wikidata.org/wiki/Q2717279) |
 | sure | Clint Eastwood | Gorillaz; Del The Funky Homosapien | Clint Eastwood | 2001 | Gorillaz | [Q770786](https://www.wikidata.org/wiki/Q770786) |
-| sure | Cry Me a River | Justin Timberlake | Cry Me a River | 2002 | Justin Timberlake | [Q91497978](https://www.wikidata.org/wiki/Q91497978) |
+| sure | Cry Me a River | Justin Timberlake | Cry Me a River | 2002 | Justin Timberlake | [Q572144](https://www.wikidata.org/wiki/Q572144) |
 | sure | Give It To Me | Timbaland; Justin Timberlake; Nelly Furtado | Give It to Me | 2007 | Timbaland | [Q1983076](https://www.wikidata.org/wiki/Q1983076) |
 | sure | WHATS POPPIN | Jack Harlow | Whats Poppin | 2020 | Jack Harlow | [Q89461958](https://www.wikidata.org/wiki/Q89461958) |
 | sure | Day 'n' Nite | Kid Cudi | Day 'n' Nite | 2008 | Kid Cudi | [Q2553272](https://www.wikidata.org/wiki/Q2553272) |
@@ -289,7 +289,7 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | PUFFIN ON ZOOTIEZ | Future | Puffin on Zootiez |  | Future | [Q112648818](https://www.wikidata.org/wiki/Q112648818) |
 | sure | Somebody's Watching Me | Rockwell | Somebody's Watching Me | 1984 | Rockwell | [Q1808459](https://www.wikidata.org/wiki/Q1808459) |
 | sure | Give It 2 Me | Madonna | Give It 2 Me | 2008 | Madonna | [Q1635691](https://www.wikidata.org/wiki/Q1635691) |
-| sure | A Horse with No Name | America | A Horse with No Name | 1971 | America | [Q943979](https://www.wikidata.org/wiki/Q943979) |
+| sure | A Horse with No Name | America | A Horse with No Name /  Everyone I Meet Is From California / Sandman | 1971 | America | [Q112692526](https://www.wikidata.org/wiki/Q112692526) |
 | sure | '74-'75 | The Connells | '74–'75 | 1993 | The Connells | [Q2619865](https://www.wikidata.org/wiki/Q2619865) |
 | sure | Starboy | The Weeknd; Daft Punk | Starboy | 2016 | The Weeknd | [Q27000439](https://www.wikidata.org/wiki/Q27000439) |
 | sure | The Way I Are | Timbaland; Keri Hilson | The Way I Are | 2007 | Timbaland | [Q786292](https://www.wikidata.org/wiki/Q786292) |
@@ -297,5 +297,12 @@ Built by `python data/match.py`. **sure**: right kind of thing, and the title an
 | sure | Ayo Technology | 50 Cent; Justin Timberlake; Timbaland | Ayo Technology | 2007 | 50 Cent | [Q783148](https://www.wikidata.org/wiki/Q783148) |
 | sure | Pon de Replay | Rihanna | Pon de Replay | 2005 | Rihanna | [Q750794](https://www.wikidata.org/wiki/Q750794) |
 | sure | Run This Town | JAY-Z; Rihanna; Kanye West | Run This Town | 2009 | Jay-Z | [Q926104](https://www.wikidata.org/wiki/Q926104) |
-| sure | Hello | Adele | Hello | 2015 | Adele | [Q21172725](https://www.wikidata.org/wiki/Q21172725) |
+| sure | Hello | Adele | Hello | 2015 | Adele | [Q57836536](https://www.wikidata.org/wiki/Q57836536) |
 | sure | Black and Gold | Sam Sparro | Black and Gold | 2008 | Sam Sparro | [Q3640778](https://www.wikidata.org/wiki/Q3640778) |
+| sure | Hold the Line | Toto | Hold the Line | 1978 | Toto | [Q2319497](https://www.wikidata.org/wiki/Q2319497) |
+| sure | Hotel California | Eagles | Hotel California | 1977 | Eagles | [Q780394](https://www.wikidata.org/wiki/Q780394) |
+| sure | Under the Boardwalk | The Drifters | Under the Boardwalk | 1964 | The Drifters | [Q3359463](https://www.wikidata.org/wiki/Q3359463) |
+| sure | Written in the Stars | Tinie Tempah; Eric Turner | Written in the Stars | 2009 | Tinie Tempah | [Q57898036](https://www.wikidata.org/wiki/Q57898036) |
+| sure | Dreams | Fleetwood Mac | Dreams | 1977 | Fleetwood Mac | [Q2311707](https://www.wikidata.org/wiki/Q2311707) |
+| sure | Ms. Jackson | Outkast | Ms. Jackson | 2000 | OutKast | [Q527234](https://www.wikidata.org/wiki/Q527234) |
+| sure | Hey Sexy Lady | Shaggy; Brian & Tony Gold | Hey Sexy Lady | 2002 | Shaggy | [Q1172441](https://www.wikidata.org/wiki/Q1172441) |

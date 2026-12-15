@@ -1,0 +1,233 @@
+# One-line descriptions, written for this project in our own words (no copied
+# blurbs). Book themes are our own grouping, used for the themes chart.
+# Songs have no descriptions: with 180+ of them, it would be too much to read.
+
+films:
+  American Gangster:
+    description: A Harlem drug lord builds an empire on heroin smuggled from Vietnam, while a detective closes in.
+  American Made:
+    description: A pilot becomes a CIA courier and a cartel smuggler in the 1980s.
+  Rain Man:
+    description: A self-centred hustler road-trips across America with the autistic brother he never knew he had.
+  Allied:
+    description: Two spies fall in love on a mission in 1942 Casablanca, then suspicion follows them to London.
+  The Shawshank Redemption:
+    description: A banker serving life for murder holds on to hope through two decades in prison.
+  Manchester by the Sea:
+    description: A grieving handyman returns home to look after his teenage nephew.
+  One Day:
+    description: Two friends' lives are revisited on the same summer day, year after year.
+  The Green Mile:
+    description: A death-row guard meets a gentle inmate with an extraordinary gift.
+  Catch Me If You Can:
+    description: A teenage con artist poses as a pilot, a doctor and a lawyer while an FBI agent gives chase.
+  Forrest Gump:
+    description: A kind-hearted man drifts through decades of American history.
+  Notting Hill:
+    description: A London bookshop owner falls for the world's most famous film star.
+  About a Boy:
+    description: A carefree Londoner's life changes when he befriends a lonely schoolboy.
+  Blood Diamond:
+    description: A smuggler and a fisherman hunt a rare diamond during Sierra Leone's civil war.
+  American History X:
+    description: A former neo-Nazi tries to stop his younger brother following the same path.
+  Gangs of New York:
+    description: A young man seeks revenge in the gang wars of 1860s New York.
+  The Great Escape:
+    description: Allied prisoners plan a mass breakout from a German camp in the Second World War.
+  Love Story:
+    description: A rich law student and a working-class music student marry against his father's wishes.
+  Titanic:
+    description: A love story across class lines aboard the doomed liner in 1912.
+  8 Mile:
+    description: A young Detroit rapper fights for respect in the city's battle-rap scene.
+  The Wolf of Wall Street:
+    description: The rise and fall of a stockbroker whose firm was built on fraud and excess.
+  This Boy's Life:
+    description: A teenager grows up under an abusive stepfather in 1950s America.
+  A Good Year:
+    description: A London trader inherits his uncle's vineyard in Provence and learns to slow down.
+  Far from the Madding Crowd:
+    description: An independent woman runs a farm and chooses between three suitors in Victorian England.
+  Papillon:
+    description: A safecracker tries again and again to escape a brutal penal colony in French Guiana.
+  Green Street:
+    description: An expelled American student falls in with a London football firm.
+  Meet Joe Black:
+    description: Death takes human form to learn about life from a dying media tycoon.
+  Good Will Hunting:
+    description: A gifted university janitor works through his past with a therapist.
+  Alpha Dog:
+    description: A young drug dealer's kidnapping of a teenager spirals out of control.
+  Saving Private Ryan:
+    description: After D-Day, a squad goes behind enemy lines to bring one soldier home.
+  Se7en:
+    description: Two detectives hunt a killer who stages his murders around the seven deadly sins.
+  In Her Shoes:
+    description: Two very different sisters fall out and find their way back to each other.
+  My Sister's Keeper:
+    description: A girl conceived to help her sick sister sues her parents for control of her own body.
+  Philadelphia:
+    description: A lawyer fired for having AIDS sues his firm for discrimination.
+  The Score:
+    description: A veteran thief agrees to one last job in Montreal.
+  Alfie:
+    description: A charming womaniser in New York begins to question his way of life.
+  The Intouchables:
+    description: A wealthy quadriplegic in Paris hires a young man from the suburbs as his carer.
+  The Bank Job:
+    description: A small-time crew pulls off a 1971 London bank raid that uncovers state secrets.
+  Zodiac:
+    description: A cartoonist, a reporter and detectives become obsessed with catching the Zodiac Killer.
+  Cocktail:
+    description: An ambitious young bartender learns the trade in New York and Jamaica.
+  Erin Brockovich:
+    description: A single mother takes on a power company over contaminated water.
+  Eden Lake:
+    description: A couple's weekend away turns into a fight for survival against a gang of teenagers.
+  The Departed:
+    description: An undercover cop and a mole in the police race to expose each other in Boston.
+  Hidden Figures:
+    description: Three Black women mathematicians at NASA help launch America into space.
+  The Imitation Game:
+    description: Alan Turing and his team race to crack the German Enigma code.
+  A Few Good Men:
+    description: Military lawyers defend two Marines accused of killing a fellow soldier.
+  Baby Boom:
+    description: A high-flying New York executive inherits a baby and rethinks her life.
+  The Iron Claw:
+    description: The Von Erich wrestling brothers and the tragedies that followed their family.
+  Maudie:
+    description: The life of Canadian folk artist Maud Lewis and her unlikely marriage.
+  The Town:
+    description: A Boston bank robber falls for a witness from one of his heists.
+  War Dogs:
+    description: Two young men from Miami win a huge US Army arms contract.
+  Marriage Story:
+    description: A couple's divorce, told with tenderness for both sides.
+  Boiler Room:
+    description: A college dropout joins a high-pressure brokerage selling dodgy stocks.
+  The Notebook:
+    description: An old man reads a love story from the 1940s to a woman in a care home.
+  The Basketball Diaries:
+    description: A promising teenage basketball player slides into heroin addiction in New York.
+  Through the Olive Trees:
+    description: While a film is shot in an earthquake-hit Iranian village, a young actor courts his co-star.
+  'Stuart: A Life Backwards':
+    description: A writer befriends a homeless man and tells his life story backwards.
+  A Beautiful Mind:
+    description: The mathematician John Nash's genius and his struggle with schizophrenia.
+  The Fighter:
+    description: Boxer Micky Ward's comeback, trained by his troubled half-brother.
+  Awakenings:
+    description: A doctor brings patients out of decades of catatonia with a new drug.
+  The Firm:
+    description: A young lawyer discovers his prestigious firm works for the mob.
+  Scarface:
+    description: A Cuban refugee rises to rule Miami's cocaine trade.
+  Mum's Guest:
+    description: A poor Tehran family scrambles to host a dinner for newlywed guests.
+  Leila's Brothers:
+    description: A woman tries to pull her debt-ridden family out of poverty in Tehran.
+  Life and a Day:
+    description: A family in south Tehran struggles with addiction and poverty as the youngest daughter faces marriage.
+books:
+  'The School of Life: An Emotional Education':
+    description: The School of Life's guide to the emotional skills school never taught.
+    theme: Calm and wellbeing
+  Ikigai:
+    description: The Japanese idea of a reason for being, drawn from Okinawa's long-lived people.
+    theme: Meaning and philosophy
+  Less Is More:
+    description: An economist argues that rich countries must move beyond growth to protect the planet.
+    theme: Society and the world
+  Feel the Fear and Do It Anyway:
+    description: A classic guide to facing fear and acting anyway.
+    theme: Mindset and habits
+  Man's Search for Himself:
+    description: A psychologist on loneliness, anxiety and the courage to be yourself.
+    theme: Meaning and philosophy
+  Atomic Habits:
+    description: How tiny, consistent changes add up to big results.
+    theme: Mindset and habits
+  The Art of Thinking Clearly:
+    description: Short chapters on the thinking errors that trip us up.
+    theme: Mind and behaviour
+  The Art of the Good Life:
+    description: 52 mental tools for a calmer, better life.
+    theme: Meaning and philosophy
+  The Kite Runner:
+    description: A man returns to Taliban-era Afghanistan to atone for betraying his childhood friend.
+    theme: Fiction
+  The Boy in the Striped Pyjamas:
+    description: A German boy befriends a Jewish boy on the other side of a concentration camp fence.
+    theme: Fiction
+  Man's Search for Meaning:
+    description: A psychiatrist's account of surviving Auschwitz and finding purpose in suffering.
+    theme: Meaning and philosophy
+  The Book You Wish Your Parents Had Read:
+    description: A psychotherapist on raising children through connection, and understanding your own upbringing.
+    theme: Relationships
+  Thinking, Fast and Slow:
+    description: A Nobel-winning psychologist explains the two systems behind how we think.
+    theme: Mind and behaviour
+  Hard and Easy:
+    description: Do the hard thing now so life is easier later.
+    theme: Mindset and habits
+  The French Art of Not Trying Too Hard:
+    description: A French philosopher on achieving more by forcing less.
+    theme: Meaning and philosophy
+  Mindset:
+    description: How believing that abilities can grow changes how we learn and succeed.
+    theme: Mindset and habits
+  Calm:
+    description: Staying calm by understanding what really causes our stress.
+    theme: Calm and wellbeing
+  It's All in Your Head:
+    description: A neurologist on real physical illness that starts in the mind.
+    theme: Mind and behaviour
+  Notes on a Nervous Planet:
+    description: Living with anxiety in a fast, always-on world.
+    theme: Calm and wellbeing
+  Drive:
+    description: 'What really motivates us: autonomy, mastery and purpose.'
+    theme: Mind and behaviour
+  When:
+    description: 'The science of timing: when to work, rest, start and finish.'
+    theme: Mindset and habits
+  Small Pleasures:
+    description: A collection of everyday pleasures we often overlook.
+    theme: Calm and wellbeing
+  A Simpler Life:
+    description: Living with less clutter and noise, and more clarity.
+    theme: Calm and wellbeing
+  The Practice of Not Thinking:
+    description: A former Buddhist monk on quietening the mind through the senses.
+    theme: Calm and wellbeing
+  Essentialism:
+    description: Doing less, but better.
+    theme: Mindset and habits
+  Calm (Copenhagen):
+    description: A Danish media researcher on finding calm through sound, routines and mindfulness.
+    theme: Calm and wellbeing
+  Philosophy of the Home:
+    description: How the homes we live in shape our lives and our happiness.
+    theme: Meaning and philosophy
+  Surrounded by Idiots:
+    description: Four behaviour types, and how to get through to each of them.
+    theme: Relationships
+  Stoicism:
+    description: The ancient philosophy of focusing on what you can control.
+    theme: Meaning and philosophy
+  The Concise Laws of Human Nature:
+    description: A shorter edition of Robert Greene's guide to the hidden motives behind how people act.
+    theme: Mind and behaviour
+  Social Intelligence:
+    description: The science of how our relationships shape us.
+    theme: Relationships
+  Factfulness:
+    description: Why the world is better than we think, and the instincts that mislead us.
+    theme: Society and the world
+  Mastery:
+    description: How great masters learned their craft, and how anyone can.
+    theme: Mindset and habits

@@ -31,6 +31,7 @@ mbid,name,kind,country,area,mb_genres,wikidata,countries
 38dd6337-19ae-4793-ab4b-313eff523457,Giorgio Moroder,Person,IT,Italy,electronic; disco; italo-disco,Q312674,Italy
 39ab1aed-75e0-4140-bd47-540276886b60,Oasis,Group,GB,United Kingdom,britpop; alternative rock; rock,Q382890,United Kingdom
 39e82ca1-733e-4203-a00f-c6a70a371625,Olive,Group,GB,United Kingdom,trip hop; electronic,Q2019953,United Kingdom
+3cce3d37-d44f-46a2-b1e3-cd7247d5015c,Tinie Tempah,Person,GB,United Kingdom,grime; electro hop; hip hop,Q46321,United Kingdom
 405528df-2632-4730-80fc-83e775a97651,Nate Dogg,Person,US,United States,g-funk; hip hop; west coast hip hop,Q47159,United States
 40f5d9e4-2de7-4f2d-ad41-e31a9a9fea27,The Smiths,Group,GB,United Kingdom,jangle pop; indie pop; post-punk,Q180598,United Kingdom
 42922db2-2e80-44b8-9cdf-0b3a6634c124,Yazoo,Group,GB,United Kingdom,new wave; synth-pop; dance,Q1410055,United Kingdom
@@ -62,6 +63,7 @@ mbid,name,kind,country,area,mb_genres,wikidata,countries
 6fd50ef2-3a31-402e-bb53-3199cc6eae4a,Digga D,Person,GB,England,gangsta rap; hip hop; uk drill,Q104772838,United Kingdom
 6ffb8ea9-2370-44d8-b678-e9237bbd347b,Kings of Leon,Group,US,United States,alternative rock; indie rock; southern rock,Q192486,United States
 73e5e69d-3554-40d8-8516-00cb38737a1c,Rihanna,Person,US,United States,pop; r&b; dance-pop,Q36844,Barbados
+73fdb566-a9b1-494c-9f32-51768ec9fd27,OutKast,Group,US,United States,hip hop; southern hip hop; pop rap,Q472595,United States
 74e6bd6b-46fd-4f6a-80e1-c16e8169a21c,Oscar and the Wolf,Group,BE,Belgium,dream pop; pop,Q15880363,Belgium
 75167b8b-44e4-407b-9d35-effe87b223cf,Neil Young,Person,CA,Canada,rock; folk rock; country rock,Q633,Canada; United States
 782f7bb8-6938-4180-b20a-5751772a8d48,Piero,Person,AR,Argentina,singer-songwriter,Q3382718,Argentina; Colombia
@@ -81,6 +83,7 @@ mbid,name,kind,country,area,mb_genres,wikidata,countries
 9689aa5a-4471-4fb4-9721-07cecda0fa9f,A Tribe Called Quest,Group,US,United States,hip hop; jazz rap; east coast hip hop,Q300602,United States
 985f7e6f-0a7e-4de7-b9ec-a5dac63cb2f7,ZAYN,Person,GB,England,pop; r&b,Q3626950,United Kingdom
 9e0e2b01-41db-4008-bd8b-988977d6019a,The Police,Group,GB,United Kingdom,new wave; rock; pop rock,Q178095,United Kingdom
+9e2d3f58-0653-4007-bcb7-1746fcdd9363,The Drifters,Group,US,United States,doo-wop; pop; r&b,Q1060576,United States
 9fff2f8a-21e6-47de-a2b8-7f449929d43f,Drake,Person,CA,Canada,hip hop; r&b; pop rap,Q33240,Canada; United States
 a0e8a1b1-5f8f-475a-a253-17415c17d0ff,Mac Miller,Person,US,United States,hip hop; abstract hip hop; jazz rap,Q324726,United States
 a410a32b-135d-4391-8ba9-d1baa58e74d9,Siavash Shams,Person,IR,Iran,persian pop,Q2280799,Iran
@@ -88,6 +91,7 @@ a499bc6f-4add-4aba-aa02-51a55574df76,Ebi,Person,US,United States,persian pop; po
 a96ac800-bfcb-412a-8a63-0a98df600700,Modest Mouse,Group,US,Portland,indie rock; alternative rock; art rock,Q431355,United States
 a96d82a0-cdca-40bf-b4c8-3d7ec178d85b,The Stranglers,Group,GB,United Kingdom,new wave; post-punk; alternative rock,Q1532854,United Kingdom
 aa7a2827-f74b-473c-bd79-03d065835cf7,Franz Ferdinand,Group,GB,United Kingdom,indie rock; post-punk revival; dance-punk,Q173180,United Kingdom
+aab5c954-cabe-432e-899e-1c4f99757327,Toto,Group,US,United States,pop rock; rock; aor,Q207472,United States
 ac9a487a-d9d2-4f27-bb23-0f4686488345,Lil Wayne,Person,US,United States,hip hop; southern hip hop; gangsta rap,Q15615,United States
 ada7a83c-e3e1-40f1-93f9-3e73dbc9298a,Arctic Monkeys,Group,GB,United Kingdom,indie rock; alternative rock; garage rock revival,Q170599,United Kingdom
 b071f9fa-14b0-4217-8e97-eb41da73f598,The Rolling Stones,Group,GB,United Kingdom,rock; blues rock; classic rock,Q11036,United Kingdom
@@ -99,6 +103,7 @@ b8638bdc-728d-4d43-a908-7be7db29073b,AJ Tracey,Person,GB,Ladbroke Grove,hip hop;
 b8a7c51f-362c-4dcb-a259-bc6e0095f0a6,Ed Sheeran,Person,GB,United Kingdom,pop; folk pop; singer-songwriter,Q47447,United Kingdom
 b95ce3ff-3d05-4e87-9e01-c97b66af13d4,Eminem,Person,US,United States,hip hop; hardcore hip hop; pop rap,Q5608,United States
 bb19c7c7-e6f2-471b-bb59-7261a480396c,Daley,Person,GB,United Kingdom,r&b; soul; alternative r&b,Q5210817,United Kingdom
+bd13909f-1c29-4c27-a874-d4aaf27c5b1a,Fleetwood Mac,Group,GB,United Kingdom,rock; soft rock; blues rock,Q106648,United Kingdom
 bd9533fa-8628-4ac2-a5e4-61ba567c31f5,Os Originais do Samba,Group,BR,Brazil,samba,Q10342046,Brazil
 bf600e2b-dc2d-4839-a1be-6ebef4087cd0,311,Group,US,United States,alternative rock; rock; rap rock,Q224565,United States
 c2e36518-9c3b-4dcb-82ad-a3fc7fe99c67,Nancy Sinatra,Person,US,United States,pop; classic rock; rock,Q233937,United States
@@ -122,14 +127,17 @@ da616429-d71b-4869-8b4e-cd279d94301c,Hayedeh,Person,IR,Iran,persian pop; pop,Q30
 daa09819-5da5-4c7a-8bef-eb372bb27ff1,Timbaland,Person,US,United States,contemporary r&b; dance-pop; hip hop,Q179257,United States
 daeea3e4-d2de-4ef4-a5c0-a90bf227c705,The Connells,Group,US,United States,alternative rock; jangle pop; power pop,Q1526312,United States
 db76c5ca-d555-4f09-b1db-baa1b713d875,Mary J. Blige,Person,US,United States,contemporary r&b; r&b; hip hop,Q228909,United States
+df2f7876-e731-4bde-965c-bd4a67b3fadd,Eric Turner,Person,US,United States,,Q2474578,United States
 e0e1db18-f7ba-4dee-95ff-7ae8cf545460,Kid Cudi,Person,US,United States,alternative hip hop; hip hop; pop rap,Q299138,United States
 e21857d5-3256-4547-afb3-4b6ded592596,Gorillaz,Group,GB,England,electronic; alternative rock; trip hop,Q189991,United Kingdom
 eeb1195b-f213-4ce1-b28c-8565211f8e43,Guns N’ Roses,Group,US,United States,hard rock; glam metal; heavy metal,Q11895,United States
 f2373b9b-4d28-4503-8e8d-1620e4ef9e08,Hamid Askari,Person,IR,Iran,persian pop,Q5927811,Iran
+f46bd570-5768-462e-b84c-c7c993bbf47e,Eagles,Group,US,United States,rock; country rock; classic rock,Q189635,United States
 f4e39feb-764f-4bf7-95cd-427add2fdcb2,Zedbazi,Group,IR,Iran,hip hop; pop rap,Q5949579,Iran
 f59c5520-5f46-4d2c-b2c4-822eabf53419,Linkin Park,Group,US,United States,nu metal; rock; rap rock,Q261,United States
 f5dfa020-ad69-41cd-b3d4-fd7af0414e94,Wiz Khalifa,Person,US,United States,hip hop; pop rap; east coast hip hop,Q117139,United States
 f7ba7fbe-c6bd-4ac0-bee9-c25c558d7d62,T.I.,Person,US,United States,hip hop; dirty south; southern hip hop,Q214227,United States
 f82bcf78-5b69-4622-a5ef-73800768d9ac,JAŸ-Z,Person,US,United States,pop rap; east coast hip hop; hip hop,Q62766,United States
 fad2875e-ba81-4637-b859-4684622dcb1c,Kimbra,Person,US,United States,art pop; indie pop; pop,Q235182,New Zealand
+fc63d806-ca89-4ea3-a404-ee6de695743f,Shaggy,Person,JM,Jamaica,dancehall; reggae; ragga,Q310763,Jamaica
 fd1a2d9d-9bb6-44de-83a3-41560658aba9,Bill Withers,Person,US,United States,soul; funk; pop soul,Q346565,United States
