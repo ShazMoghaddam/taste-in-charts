@@ -12,8 +12,9 @@ book or song updates the headlines and takeaways too.
 from __future__ import annotations
 
 import math
+import re
 import shutil
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 
 import pandas as pd
@@ -23,6 +24,8 @@ from . import charts
 from .config import DATA, ROOT
 
 DOCS = ROOT / "docs"
+README = ROOT / "README.md"
+MARKERS = ("<!-- charts:start -->", "<!-- charts:end -->")
 TEMPLATE = Path(__file__).parent / "templates" / "report.html"
 REPO = "https://github.com/ShazMoghaddam/taste-in-charts"
 SITE = "https://shazmoghaddam.github.io/taste-in-charts/"
@@ -535,6 +538,67 @@ def stat(big: str, label: str, colour: str) -> str:
     )
 
 
+# The README's charts block ------------------------------------------------------------
+
+
+def markdown(html_text: str) -> str:
+    """A takeaway as Markdown: bold stays bold, every other tag goes."""
+    text = re.sub(r"</?strong>", "**", html_text)
+    return unescape(re.sub(r"<[^>]+>", "", text))
+
+
+def readme_charts(section_html: str) -> str:
+    """The section's charts for the README, light or dark to match GitHub's theme. Two
+    half-width charts sit side by side, with their takeaways in a list underneath."""
+    cards = re.findall(
+        r'<figure class="([^"]+)">.*?srcset="charts/([a-z-]+)-dark\.svg".*?alt="([^"]*)".*?'
+        r"<figcaption>(.*?)</figcaption>",
+        section_html,
+    )
+    out, row = [], []
+
+    def flush():
+        if row:
+            pics = "\n".join(pic for pic, _ in row)
+            notes = "\n".join(f"- {note}" for _, note in row)
+            out.append(f"<p>\n{pics}\n</p>\n\n{notes}\n")
+            row.clear()
+
+    for cls, name, alt, caption in cards:
+        width = charts.WIDE if "card--wide" in cls else charts.HALF
+        pic = (
+            "<picture>"
+            f'<source media="(prefers-color-scheme: dark)" srcset="charts/{name}-dark.svg">'
+            f'<img src="charts/{name}-light.svg" alt="{alt}" width="{width}">'
+            "</picture>"
+        )
+        row.append((pic, markdown(caption)))
+        if width == charts.WIDE or len(row) == 2:
+            flush()
+    flush()
+    return "\n".join(out)
+
+
+def readme_block(f: dict, sections: dict[str, str]) -> str:
+    findings = "\n".join(f"- **{big}** {label}" for big, label, _ in headlines(f))
+    parts = [
+        MARKERS[0],
+        "## Headline findings\n",
+        findings + "\n",
+    ]
+    for title, html_text in sections.items():
+        parts.append(f"## {title}\n")
+        parts.append(readme_charts(html_text))
+    parts.append(MARKERS[1])
+    return "\n".join(parts)
+
+
+def update_readme(f: dict, sections: dict[str, str]) -> None:
+    text = README.read_text(encoding="utf-8")
+    start, end = text.index(MARKERS[0]), text.index(MARKERS[1]) + len(MARKERS[1])
+    README.write_text(text[:start] + readme_block(f, sections) + text[end:], encoding="utf-8")
+
+
 def build(alts: dict[str, str]) -> None:
     """Write docs/. alts: {chart name: alt text}, from charts.build_all()."""
     import json
@@ -555,6 +619,12 @@ def build(alts: dict[str, str]) -> None:
         f"{counts} from Shaz Moghaddam's diary and playlists, turned into data and charts: "
         "decades, true stories, actors, themes, genres, collaborations and where it all comes from."
     )
+    sections = {
+        "Films": films_section(f, alts),
+        "Books": books_section(f, alts),
+        "Music": music_section(f, alts),
+        "Across all three": across_section(f, alts),
+    }
     page = TEMPLATE.read_text(encoding="utf-8").format(
         description=escape(description),
         site=SITE,
@@ -566,10 +636,10 @@ def build(alts: dict[str, str]) -> None:
         n_books=plus(f["n_books"]),
         n_songs=plus(f["n_songs"]),
         stats="".join(stat(*s) for s in headlines(f)),
-        films=films_section(f, alts),
-        books=books_section(f, alts),
-        music=music_section(f, alts),
-        across=across_section(f, alts),
+        films=sections["Films"],
+        books=sections["Books"],
+        music=sections["Music"],
+        across=sections["Across all three"],
         map_message=escape(json.dumps(map_message(f), sort_keys=True)),
         map_list=map_list(f),
         pairings=pairings(f),
@@ -583,3 +653,4 @@ def build(alts: dict[str, str]) -> None:
         song_count=f["n_songs"],
     )
     (DOCS / "index.html").write_text(page, encoding="utf-8")
+    update_readme(f, sections)

@@ -33,7 +33,7 @@ jobs:
       - name: Test (offline, uses the committed data)
         run: pytest -q
 
-      - name: Charts and report page are up to date
+      - name: Charts, report page and README are up to date
         run: |
           python -m taste.report
-          git diff --exit-code -- charts docs
+          git diff --exit-code -- charts docs README.md

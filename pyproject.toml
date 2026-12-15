@@ -4,11 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "taste-in-charts"
-version = "0.1.0"
-description = "My standout films, books and songs, turned into data and charts with Bezel Charts."
+version = "1.0.0"
+description = "A personal almanac: 60+ films, 30+ books and 190+ songs, turned into data and charts with Bezel Charts."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Shaz Moghaddam" }]
+keywords = ["data-visualization", "charts", "bezel-charts", "wikidata", "musicbrainz", "films", "books", "music"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Visualization",
+  "Private :: Do Not Upload",
+]
 requires-python = ">=3.11"
 dependencies = [
   "pandas>=2.2",
@@ -24,7 +30,9 @@ dev = ["pytest>=8.0", "ruff>=0.6"]
 
 [project.urls]
 Homepage = "https://shazmoghaddam.github.io/"
+Report = "https://shazmoghaddam.github.io/taste-in-charts/"
 Repository = "https://github.com/ShazMoghaddam/taste-in-charts"
+Changelog = "https://github.com/ShazMoghaddam/taste-in-charts/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 packages = ["taste"]
