@@ -170,3 +170,26 @@ def books(f: Fetcher) -> pd.DataFrame:
             }
         )
     return pd.DataFrame(rows)
+
+
+def true_stories(f: Fetcher, qids: list[str]) -> dict[str, str]:
+    """{QID: why it counts as a true story} for films Wikidata ties to real events.
+
+    A film counts if Wikidata calls it a biographical film or a docudrama, or
+    if its main subject is a real person. "Historical film" alone doesn't
+    count: Titanic is set during a real event, but its story is invented.
+    """
+    query = f"""
+    SELECT ?item ?genreLabel ?subjectLabel WHERE {{
+      VALUES ?item {{ {wd.values(qids)} }}
+      {{ ?item wdt:P136 ?genre . VALUES ?genre {{ wd:Q645928 wd:Q622370 }} }}
+      UNION
+      {{ ?item wdt:P921 ?subject . ?subject wdt:P31 wd:Q5 . }}
+      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
+    }}"""
+    out: dict[str, str] = {}
+    for row in wd.sparql(f, query):
+        q = wd.qid(row["item"])
+        reason = row.get("genreLabel") or f"about {row.get('subjectLabel', 'a real person')}"
+        out.setdefault(q, reason)
+    return out
