@@ -22,7 +22,7 @@ dependencies = [
   "pyyaml>=6.0",
   # Pinned: a new version can change how the charts look. Dependabot raises it,
   # and the Redraw charts workflow redraws the charts on that pull request.
-  "bezel-charts==1.17.0",
+  "bezel-charts==1.18.1",
 ]
 
 [project.optional-dependencies]
